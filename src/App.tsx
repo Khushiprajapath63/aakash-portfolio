@@ -26,7 +26,7 @@ function App() {
             <p className="eyebrow">INTERIOR DESIGNER</p>
 
             <h1>
-              Hi, I'm <span>Aakash Prajapat</span>
+              <span>Hi, I'm Aakash Prajapat</span>
             </h1>
 
             <h3>
@@ -532,7 +532,7 @@ function App() {
             <div className="contact-item">
               <span>LINKEDIN</span>
               <a
-                href="https://linkedin.com/in/aakash-prajapat"
+                href=" https://www.linkedin.com/in/aakash-prajapat-29b27b35b"
                 target="_blank"
                 rel="noreferrer"
               >
