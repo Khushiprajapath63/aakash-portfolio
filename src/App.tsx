@@ -271,7 +271,11 @@ function App() {
             <p>Explore detailed presentations and design documentation.</p>
 
             <div className="document-list">
-              <a href="/projects/BRAVO retail design project.pdf" target="_blank" rel="noreferrer">
+              <a
+                href="/projects/BRAVO retail design project.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <span>BRAVO retail design project.pdf</span>
                 <span>View PDF ↗</span>
               </a>
@@ -294,12 +298,20 @@ function App() {
                 <span>View PDF ↗</span>
               </a>
 
-              <a href="/projects/AROH residential landscape project.pdf" target="_blank" rel="noreferrer">
+              <a
+                href="/projects/AROH residential landscape project.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <span>AROH residential landscape project.pdf</span>
                 <span>View PDF ↗</span>
               </a>
 
-              <a href="/projects/Aakash Prajapat PORTFOLIO 2026.pdf" target="_blank" rel="noreferrer">
+              <a
+                href="/projects/Aakash Prajapat PORTFOLIO 2026.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
                 <span>Aakash Prajapat PORTFOLIO 2026.pdf</span>
                 <span>View PDF ↗</span>
               </a>
@@ -532,7 +544,7 @@ function App() {
             <div className="contact-item">
               <span>LINKEDIN</span>
               <a
-                href=" https://www.linkedin.com/in/aakash-prajapat-29b27b35b"
+                href="https://www.linkedin.com/in/aakash-prajapat-29b27b35b"
                 target="_blank"
                 rel="noreferrer"
               >
